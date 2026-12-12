@@ -1,0 +1,426 @@
+[
+  {
+    "name": "Café Cola’o",
+    "category": "Café Cola’o",
+    "size": "8 oz",
+    "price": 3,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Café Cola’o",
+    "category": "Café Cola’o",
+    "size": "12 oz",
+    "price": 4.25,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Cola’o con leche",
+    "category": "Café Cola’o",
+    "size": "8 oz",
+    "price": 3.5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Cola’o con leche",
+    "category": "Café Cola’o",
+    "size": "12 oz",
+    "price": 4.75,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "El Pocillo",
+    "category": "Café Cola’o",
+    "size": "4 oz",
+    "price": 3,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Cortadito Criollo",
+    "category": "Café Cola’o",
+    "size": "4 oz",
+    "price": 3.25,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Término Medio",
+    "category": "Café Cola’o",
+    "size": "8 oz",
+    "price": 4,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Mocha Criollo",
+    "category": "Café Cola’o",
+    "size": "8 oz",
+    "price": 4.5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Mocha Criollo",
+    "category": "Café Cola’o",
+    "size": "12 oz",
+    "price": 5.75,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Espresso",
+    "category": "Espresso",
+    "size": "",
+    "price": 2,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Doppio",
+    "category": "Espresso",
+    "size": "",
+    "price": 2.75,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Macchiato",
+    "category": "Espresso",
+    "size": "4 oz",
+    "price": 3.75,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Cappuccino",
+    "category": "Espresso",
+    "size": "8 oz",
+    "price": 4.25,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Cappuccino",
+    "category": "Espresso",
+    "size": "12 oz",
+    "price": 5.25,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Latte",
+    "category": "Espresso",
+    "size": "8 oz",
+    "price": 4,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Latte",
+    "category": "Espresso",
+    "size": "12 oz",
+    "price": 5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Americano",
+    "category": "Espresso",
+    "size": "8 oz",
+    "price": 3.5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Americano",
+    "category": "Espresso",
+    "size": "12 oz",
+    "price": 4.5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Cortadito",
+    "category": "Espresso",
+    "size": "4 oz",
+    "price": 3.5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Mocha",
+    "category": "Espresso",
+    "size": "8 oz",
+    "price": 5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Mocha",
+    "category": "Espresso",
+    "size": "12 oz",
+    "price": 6,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Iced Americano",
+    "category": "Café frío",
+    "size": "8 oz",
+    "price": 3.75,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Iced Americano",
+    "category": "Café frío",
+    "size": "12 oz",
+    "price": 4.5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Iced Latte",
+    "category": "Café frío",
+    "size": "8 oz",
+    "price": 4.75,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Iced Latte",
+    "category": "Café frío",
+    "size": "12 oz",
+    "price": 5.75,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Iced Cola’o",
+    "category": "Café frío",
+    "size": "8 oz",
+    "price": 4.25,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Iced Cola’o",
+    "category": "Café frío",
+    "size": "12 oz",
+    "price": 5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Iced Cola’o Latte",
+    "category": "Café frío",
+    "size": "8 oz",
+    "price": 4.5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Iced Cola’o Latte",
+    "category": "Café frío",
+    "size": "12 oz",
+    "price": 5.5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Limonada de aguacate",
+    "category": "Bebidas",
+    "size": "12 oz",
+    "price": 6,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Jugos frescos del país",
+    "category": "Bebidas",
+    "size": "12 oz",
+    "price": 5,
+    "availability": "Temporada",
+    "description": ""
+  },
+  {
+    "name": "Refrescos locales",
+    "category": "Bebidas",
+    "size": "",
+    "price": 2,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Agua embotellada",
+    "category": "Bebidas",
+    "size": "",
+    "price": 2,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "El Mañanero (Breakfast Sando)",
+    "category": "Criollos",
+    "size": "",
+    "price": 12,
+    "availability": "",
+    "description": "Pan, proteína, queso y huevo a escoger. Papas shoestring y salsa de la casa."
+  },
+  {
+    "name": "Tocororo (Cubano)",
+    "category": "Criollos",
+    "size": "",
+    "price": 14,
+    "availability": "",
+    "description": "Pernil al caldero, jamón Black Forest, pepinillos, queso blanco, mostaza amarilla y mayonesa japonesa en pan soba’o."
+  },
+  {
+    "name": "Pitirre Sando (Pastrami)",
+    "category": "Criollos",
+    "size": "",
+    "price": 15,
+    "availability": "",
+    "description": "Pastrami con cebollas, queso blanco, pepinillos, repollo, mostaza marrón y mayonesa japonesa en pan criollo."
+  },
+  {
+    "name": "Jacinto Dame la Vaca (Bistec)",
+    "category": "Criollos",
+    "size": "",
+    "price": 14,
+    "availability": "",
+    "description": "Bistec encebollado, queso blanco, mayonesa japonesa, lechuga iceberg y tomates locales en pan criollo."
+  },
+  {
+    "name": "3 Zumbadores (Tripleta)",
+    "category": "Criollos",
+    "size": "",
+    "price": 15,
+    "availability": "",
+    "description": "Bistec encebollado, pernil, jamón Black Forest, salsa de la casa y papas shoestring en pan soba’o."
+  },
+  {
+    "name": "Vittata Club (BLT)",
+    "category": "Especialidad",
+    "size": "",
+    "price": 14,
+    "availability": "",
+    "description": "Tocineta, romana con aderezo Caesar, tomates en vinagreta blanca y crema roja en shokupan."
+  },
+  {
+    "name": "Papagayo Special (Cheesesteak)",
+    "category": "Especialidad",
+    "size": "",
+    "price": 15,
+    "availability": "",
+    "description": "Res a la plancha con cebolla y mezcla de quesos blancos en sesame butter roll."
+  },
+  {
+    "name": "Carolina & Harlem (Chopped Cheese)",
+    "category": "Especialidad",
+    "size": "",
+    "price": 14,
+    "availability": "",
+    "description": "Res molida, cebolla, americano blanco, iceberg, tomate, salsa de la casa, mayonesa japonesa y ketchup en shokupan."
+  },
+  {
+    "name": "Bienteveo Sando (Chicken Cutlet)",
+    "category": "Especialidad",
+    "size": "",
+    "price": 17,
+    "availability": "Solo sábados",
+    "description": "Pollo empanado en panko, quesos blancos, romana con Caesar y salsa vodka con pesto de pistacho en sesame butter roll."
+  },
+  {
+    "name": "Crema caliente del día",
+    "category": "Otros",
+    "size": "8 oz",
+    "price": 3.5,
+    "availability": "Mientras dure",
+    "description": ""
+  },
+  {
+    "name": "Caesar",
+    "category": "Ensaladas",
+    "size": "",
+    "price": 10,
+    "availability": "",
+    "description": "Pollo y wrap integral opcionales."
+  },
+  {
+    "name": "White Balsamic Vin",
+    "category": "Ensaladas",
+    "size": "",
+    "price": 8.5,
+    "availability": "",
+    "description": "Pollo y wrap integral opcionales."
+  },
+  {
+    "name": "House Vin",
+    "category": "Ensaladas",
+    "size": "",
+    "price": 7,
+    "availability": "",
+    "description": "Pollo y wrap integral opcionales."
+  },
+  {
+    "name": "Tostadas",
+    "category": "Otros",
+    "size": "",
+    "price": 5,
+    "availability": "",
+    "description": "Pan e ingredientes a escoger."
+  },
+  {
+    "name": "Croquetas de jamón",
+    "category": "Otros",
+    "size": "1 ud",
+    "price": 1.75,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Croquetas de jamón",
+    "category": "Otros",
+    "size": "3 uds",
+    "price": 4.75,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Papas fritas de la casa",
+    "category": "Otros",
+    "size": "",
+    "price": 4.5,
+    "availability": "",
+    "description": ""
+  },
+  {
+    "name": "Galleta de mantequilla caramelizada",
+    "category": "Postres",
+    "size": "",
+    "price": 5,
+    "availability": "",
+    "description": "Chocolate negro, pistachos y sal de mar."
+  },
+  {
+    "name": "Pedazo de bizcocho de limón",
+    "category": "Postres",
+    "size": "",
+    "price": 5,
+    "availability": "",
+    "description": "Con poppy."
+  },
+  {
+    "name": "Dona de plátano maduro",
+    "category": "Postres",
+    "size": "",
+    "price": 5,
+    "availability": "",
+    "description": ""
+  }
+]
